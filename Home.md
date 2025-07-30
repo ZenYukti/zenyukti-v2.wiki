@@ -8,57 +8,6 @@
 <a href="https://discord.gg/mN3DeFnb"><img src="https://img.shields.io/discord/your-discord-id?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord"></a>
 <a href="https://linkedin.com/company/zenyukti"><img src="https://img.shields.io/badge/LinkedIn-ZenYukti-blue?style=for-the-badge&amp;logo=linkedin" alt="LinkedIn"></a></p>
 <hr>
-<h2>📑 Navigation Guide</h2>
-
-Section | Description
--- | --
-🏠 Home | Overview and quick start
-🎯 About ZenYukti | Mission, vision, and core identity
-👥 Community Structure | How we organize and collaborate
-🛠️ Technical Framework | Our tech stack and project approach
-🌐 Digital Presence | Platforms and online presence
-👨‍💻 Team Structure | Meet the ZenCrew
-🚀 Getting Started | How to join and contribute
-📚 Resources | Documentation and guides
-
-
-<h3>Long-term Goals</h3>
-<ul>
-<li>🎯 <strong>10,000+ Community Members</strong> by end of 2025</li>
-<li>🚀 <strong>100+ Open Source Projects</strong> in our organization</li>
-<li>🏆 <strong>Industry Recognition</strong> as leading developer community</li>
-<li>🌐 <strong>Global Chapters</strong> in major tech cities worldwide</li>
-</ul>
-<hr>
-<h2>🙏 Acknowledgments</h2>
-<h3>Special Thanks</h3>
-<ul>
-<li>👥 <strong>All Contributors</strong> - Every pull request and discussion makes us stronger</li>
-<li>🌐 <strong>Open Source Community</strong> - For inspiration and endless learning</li>
-<li>🛠️ <strong>Vite Team</strong> - For the amazing build tool that powers our website</li>
-<li>🐙 <strong>GitHub</strong> - For providing the platform that makes collaboration possible</li>
-<li>📚 <strong>MDN Web Docs</strong> - For comprehensive web development documentation</li>
-</ul>
-<h3>Built With ❤️</h3>
-<p><strong>Made with passion by the ZenYukti Community</strong></p>
-<blockquote>
-<p><em>"We don't code. We play it."</em> - Building the future, one commit at a time.</p>
-</blockquote>
-<hr>
-<p><strong>⭐ Star our repositories if you find them helpful!</strong></p>
-<p><a href="https://github.com/ZenYukti"><img src="https://img.shields.io/badge/GitHub-ZenYukti-black?style=for-the-badge&amp;logo=github" alt="GitHub Organization"></a>
-<a href="https://discord.com/invite/yjkTVQwTWs"><img src="https://img.shields.io/badge/Discord-Join%20Us-7289DA?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Join Discord"></a>
-<a href="https://linkedin.com/company/zenyukti"><img src="https://img.shields.io/badge/LinkedIn-Follow-blue?style=for-the-badge&amp;logo=linkedin" alt="Follow LinkedIn"></a></p></body></html><!--EndFragment-->
-</body>
-</html># 🌟 Welcome to ZenYukti Wiki
-
-> **"Learn. Build. Share."** - Empowering developers through community-driven innovation
-
-[![GitHub Stars](https://img.shields.io/github/stars/ZenYukti/website?style=for-the-badge)](https://github.com/ZenYukti/website)
-[![Discord](https://img.shields.io/discord/your-discord-id?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/yjkTVQwTWs)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ZenYukti-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/company/zenyukti)
-
----
 
 ## 📑 Navigation Guide
 
