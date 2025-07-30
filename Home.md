@@ -1,325 +1,361 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><center><h1>Welcome to ZenYukti Wiki</h1>
-<p><strong>Learn. Build. Share.</strong></p>
-<p><em>"We don't code. We play it."</em></p>
-</center>
-<hr>
-<p><strong>Quick Links:</strong></p>
-<ul>
-<li><a href="https://github.com/ZenYukti">GitHub Organization</a> | <a href="https://discord.com/invite/yjkTVQwTWs">Discord Community</a> | <a href="https://linkedin.com/company/zenyukti">LinkedIn</a> | <a href="https://zenyukti.github.io/website">Website</a></li>
-</ul>
-<hr>
-<h2>🌟 What is ZenYukti?</h2>
-<p>ZenYukti is an <strong>innovative community initiative</strong> designed to empower individuals through collaborative learning, building real-world projects, and sharing knowledge. We're not just another student club – we're a <strong>professional, inspiring developer community</strong> that extends far beyond collegiate boundaries.</p>
-<h3>Our Mission</h3>
+<!--StartFragment--><html><head></head><body><h1>🚀 ZenYukti Community Wiki</h1>
 <blockquote>
-<p>To grow as a professional, inspiring developer community by building real-world projects, collaborating openly, and uplifting one another.</p>
+<p><strong>"Learn. Build. Share."</strong> — <em>We don't code. We play it.</em></p>
 </blockquote>
-<h3>Our Vision</h3>
-<p>A thriving ecosystem where <strong>anyone, anywhere</strong> can learn, contribute, and grow together through meaningful collaboration and hands-on project development.</p>
+<p><strong>Welcome to ZenYukti</strong> — An innovative developer community initiative that transcends traditional boundaries. We're building a professional, inspiring ecosystem where anyone can learn, contribute, and grow through real-world projects and open collaboration.</p>
 <hr>
-<h2>🎯 Core Principles</h2>
+<h2>🎯 Quick Navigation</h2>
 
-Principle | Description
--- | --
-🎓 Learn | Continuous learning through hands-on experience and community knowledge sharing
-🔨 Build | Creating real-world projects that solve problems and showcase skills
-🤝 Share | Open collaboration, knowledge transfer, and mutual upliftment
+🌟 Community | 💻 Technical | 👥 Organization
+-- | -- | --
+Discord Community | GitHub Organization | Team Structure
+LinkedIn Company | Website Repository | Getting Involved
+Official Website | Project Guidelines | Contact Us
 
 
-<h3>Content Strategy</h3>
+<h3>Content &amp; Publishing Strategy</h3>
 <ul>
-<li><strong>LinkedIn</strong>: 4-5 posts/week (insights, updates, member highlights)</li>
-<li><strong>Instagram</strong>: 1-2 posts/week (visual content, reels, behind-the-scenes)</li>
-<li><strong>Twitter</strong>: Daily/alternate day tweets (tech threads, updates)</li>
-<li><strong>Future Blog</strong>: Hashnode-powered publication for technical articles</li>
+<li><strong>📝 Future Blog</strong>: Hashnode-powered technical publication</li>
+<li><strong>📱 Instagram</strong>: Visual storytelling (1-2 posts/week)</li>
+<li><strong>🐦 Twitter</strong>: Tech insights &amp; updates (daily/alternate)</li>
+<li><strong>🎥 YouTube</strong>: Tutorial content &amp; community highlights (planned)</li>
 </ul>
 <hr>
-<h2>🚀 Getting Involved</h2>
-<h3>For Members</h3>
+<h2>🚀 Participation Pathways</h2>
+<h3>🌱 For New Members</h3>
 <ol>
-<li><strong>Join our Discord</strong>: <a href="https://discord.com/invite/yjkTVQwTWs">discord.com/invite/yjkTVQwTWs</a></li>
-<li><strong>Follow us on LinkedIn</strong>: Stay updated with opportunities</li>
-<li><strong>Participate in discussions</strong>: Engage with the community</li>
+<li><strong>Join Discord Community</strong> → <a href="https://discord.com/invite/yjkTVQwTWs">discord.com/invite/yjkTVQwTWs</a></li>
+<li><strong>Follow Professional Updates</strong> → <a href="https://linkedin.com/company/zenyukti">LinkedIn Company Page</a></li>
+<li><strong>Engage in Discussions</strong> → Participate in community conversations</li>
+<li><strong>Explore Opportunities</strong> → Stay updated with learning and project opportunities</li>
 </ol>
-<h3>For Contributors</h3>
+<h3>🔨 For Active Contributors</h3>
 <ol>
-<li><strong>Explore our GitHub</strong>: Check out ongoing projects</li>
-<li><strong>Join project teams</strong>: Use our website's skill-matching service</li>
-<li><strong>Contribute to open source</strong>: Start with good first issues</li>
+<li><strong>Explore GitHub Projects</strong> → <a href="https://github.com/ZenYukti">github.com/ZenYukti</a></li>
+<li><strong>Join Development Teams</strong> → Use website skill-matching service</li>
+<li><strong>Contribute to Open Source</strong> → Start with "good first issue" labels</li>
+<li><strong>Lead Initiatives</strong> → Propose and lead community projects</li>
 </ol>
-<h3>For Mentors</h3>
+<h3>🧭 For Mentors &amp; Experts</h3>
 <ol>
-<li><strong>Reach out via Discord</strong>: Share your expertise</li>
-<li><strong>Host live sessions</strong>: Tech talks, career guidance</li>
-<li><strong>Review projects</strong>: Help guide community projects</li>
+<li><strong>Connect via Discord</strong> → Share expertise with community</li>
+<li><strong>Host Knowledge Sessions</strong> → Tech talks, career guidance, workshops</li>
+<li><strong>Review &amp; Guide Projects</strong> → Provide feedback on community initiatives</li>
+<li><strong>Industry Partnerships</strong> → Facilitate collaborations and opportunities</li>
 </ol>
 <hr>
-<h2>📈 Growth &amp; Future Vision</h2>
-<h3>Expansion Goals</h3>
+<h2>📈 Growth Strategy &amp; Vision</h2>
+<h3>🌍 Expansion Objectives</h3>
 <ul>
-<li><strong>🌍 Global Reach</strong>: Open and accessible to anyone, anywhere</li>
-<li><strong>📝 Content Domain</strong>: Hashnode-powered publication for dev blogs</li>
-<li><strong>🤝 Strategic Partnerships</strong>: Industry collaborations and sponsorships</li>
-<li><strong>🏆 Impact Projects</strong>: Real-world solutions with measurable impact</li>
+<li><strong>Global Accessibility</strong>: Open to contributors worldwide, not limited to any institution</li>
+<li><strong>Professional Recognition</strong>: Industry partnerships and sponsorship opportunities</li>
+<li><strong>Impact Measurement</strong>: Real-world project outcomes and member career advancement</li>
+<li><strong>Knowledge Hub</strong>: Comprehensive technical content and learning resources</li>
 </ul>
-<h3>Success Metrics</h3>
+<h3>🎯 Success Metrics</h3>
 <ul>
-<li>Community growth across all platforms</li>
-<li>Project contributions and completions</li>
-<li>Member skill development and career advancement</li>
-<li>Industry recognition and partnerships</li>
+<li><strong>Community Growth</strong>: Sustained increase across all platforms</li>
+<li><strong>Project Delivery</strong>: Completed projects with measurable impact</li>
+<li><strong>Member Development</strong>: Skill advancement and career progression tracking</li>
+<li><strong>Industry Integration</strong>: Professional opportunities and recognition</li>
+</ul>
+<h3>🔮 Future Initiatives</h3>
+<ul>
+<li><strong>📚 Technical Publication</strong>: Hashnode-powered developer blog</li>
+<li><strong>🤝 Corporate Partnerships</strong>: Industry collaboration programs</li>
+<li><strong>🏆 Impact Projects</strong>: Solutions addressing real-world challenges</li>
+<li><strong>🎓 Learning Pathways</strong>: Structured skill development programs</li>
 </ul>
 <hr>
-<h2>📚 Wiki Navigation</h2>
-<h3>📖 Essential Pages</h3>
+<h2>📚 Documentation Hub</h2>
+<h3>🚀 Getting Started</h3>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Getting-Started">Getting Started Guide</a></strong> - New member onboarding</li>
-<li><strong><a href="https://claude.ai/chat/Project-Guidelines">Project Guidelines</a></strong> - How to contribute to projects</li>
-<li><strong><a href="https://claude.ai/chat/Community-Rules">Community Rules</a></strong> - Code of conduct and guidelines</li>
-<li><strong><a href="https://claude.ai/chat/Team-Structure">Team Structure</a></strong> - Detailed team information</li>
+<li><strong><a href="https://claude.ai/chat/Getting-Started">New Member Guide</a></strong> — Complete onboarding process</li>
+<li><strong><a href="https://claude.ai/chat/Community-Rules">Community Guidelines</a></strong> — Code of conduct and participation standards</li>
+<li><strong><a href="https://claude.ai/chat/Skill-Assessment">Skill Assessment</a></strong> — Find your contribution area</li>
 </ul>
-<h3>🛠️ Technical Documentation</h3>
+<h3>🛠️ Technical Resources</h3>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Development-Setup">Development Setup</a></strong> - Local development environment</li>
-<li><strong><a href="https://claude.ai/chat/Contributing">Contributing Guide</a></strong> - How to contribute code</li>
-<li><strong><a href="https://claude.ai/chat/API-Docs">API Documentation</a></strong> - Technical specifications</li>
-<li><strong><a href="https://claude.ai/chat/Deployment">Deployment Guide</a></strong> - Production deployment process</li>
+<li><strong><a href="https://claude.ai/chat/Development-Setup">Development Setup</a></strong> — Local environment configuration</li>
+<li><strong><a href="https://claude.ai/chat/Contributing">Contributing Guide</a></strong> — Code contribution workflow</li>
+<li><strong><a href="https://claude.ai/chat/API-Docs">API Documentation</a></strong> — Technical specifications and endpoints</li>
+<li><strong><a href="https://claude.ai/chat/Deployment">Deployment Process</a></strong> — Production deployment procedures</li>
 </ul>
 <h3>🎯 Project Resources</h3>
 <ul>
-<li><strong><a href="https://claude.ai/chat/Project-Ideas">Project Ideas</a></strong> - Community project suggestions</li>
-<li><strong><a href="https://claude.ai/chat/Resources">Resource Library</a></strong> - Curated learning materials</li>
-<li><strong><a href="https://claude.ai/chat/Templates">Template Gallery</a></strong> - Reusable project templates</li>
-<li><strong><a href="https://claude.ai/chat/Best-Practices">Best Practices</a></strong> - Code and project standards</li>
+<li><strong><a href="https://claude.ai/chat/Project-Ideas">Project Ideas Repository</a></strong> — Community-driven project suggestions</li>
+<li><strong><a href="https://claude.ai/chat/Resources">Resource Library</a></strong> — Curated learning materials and tools</li>
+<li><strong><a href="https://claude.ai/chat/Templates">Template Gallery</a></strong> — Production-ready project templates</li>
+<li><strong><a href="https://claude.ai/chat/Best-Practices">Best Practices</a></strong> — Code standards and project guidelines</li>
 </ul>
 <hr>
 <h2>🤝 Contact &amp; Support</h2>
-<p><strong>Have questions? Need help? Want to contribute?</strong></p>
+<h3>💬 Community Support</h3>
 <ul>
-<li><strong>Discord</strong>: <a href="https://discord.com/invite/yjkTVQwTWs">Ask Questions</a></li>
-<li><strong>Email</strong>: <a href="mailto:zenyukti@ayushhardeniya.site">Official Contact</a></li>
-<li><strong>GitHub</strong>: <a href="https://github.com/ZenYukti/website/issues">Report Issues</a></li>
+<li><strong>General Questions</strong>: <a href="https://discord.com/invite/yjkTVQwTWs">Discord Community</a></li>
+<li><strong>Technical Issues</strong>: <a href="https://github.com/ZenYukti/website/issues">GitHub Issues</a></li>
+<li><strong>Official Inquiries</strong>: <a href="mailto:zenyukti@ayushhardeniya.site">zenyukti@ayushhardeniya.site</a></li>
+</ul>
+<h3>🌟 Connect With Us</h3>
+<ul>
+<li><strong>Professional Updates</strong>: <a href="https://linkedin.com/company/zenyukti">LinkedIn Company</a></li>
+<li><strong>Project Updates</strong>: <a href="https://github.com/ZenYukti">GitHub Organization</a></li>
+<li><strong>Real-time Chat</strong>: <a href="https://discord.com/invite/yjkTVQwTWs">Discord Server</a></li>
 </ul>
 <hr>
-<p><strong>Built by students. Backed by passion.</strong></p>
-<p><em>ZenYukti - Where learning meets building, and sharing creates community.</em></p>
-<p><strong>⭐ Star our repositories • 🤝 Join our community • 🚀 Build the future together</strong></p>
+<h2>🏆 Recognition &amp; Achievements</h2>
+<p><em>As ZenYukti grows, this section will showcase our community achievements, project impacts, member success stories, and industry recognition.</em></p>
 <hr>
-<p><em>Last updated: July 30, 2025</em></p></body></html><!--EndFragment-->
+<p><strong>🌟 Built by students. Backed by passion. Powered by community.</strong></p>
+<blockquote>
+<p><em>ZenYukti represents the intersection of learning, building, and sharing — where individual growth meets collective impact.</em></p>
+</blockquote>
+<p><strong>Join the movement</strong>: ⭐ Star our repositories • 🤝 Join our community • 🚀 Build the future together</p>
+<hr>
+<p><em>📅 Last updated: July 30, 2025 | 👥 Community-maintained documentation</em></p></body></html><!--EndFragment-->
 </body>
-</html># Welcome to ZenYukti Wiki
+</html># 🚀 ZenYukti Community Wiki
 
-**Learn. Build. Share.**
+> **"Learn. Build. Share."** — *We don't code. We play it.*
 
-*"We don't code. We play it."*
-
----
-
-**Quick Links:**
-- [[GitHub Organization](https://github.com/ZenYukti)](https://github.com/ZenYukti) | [[Discord Community](https://discord.com/invite/yjkTVQwTWs)](https://discord.com/invite/yjkTVQwTWs) | [[LinkedIn](https://linkedin.com/company/zenyukti)](https://linkedin.com/company/zenyukti) | [[Website](https://zenyukti.github.io/website)](https://zenyukti.github.io/website)
+**Welcome to ZenYukti** — An innovative developer community initiative that transcends traditional boundaries. We're building a professional, inspiring ecosystem where anyone can learn, contribute, and grow through real-world projects and open collaboration.
 
 ---
 
-## 🌟 What is ZenYukti?
+## 🎯 Quick Navigation
 
-ZenYukti is an **innovative community initiative** designed to empower individuals through collaborative learning, building real-world projects, and sharing knowledge. We're not just another student club – we're a **professional, inspiring developer community** that extends far beyond collegiate boundaries.
-
-### Our Mission
-> To grow as a professional, inspiring developer community by building real-world projects, collaborating openly, and uplifting one another.
-
-### Our Vision
-A thriving ecosystem where **anyone, anywhere** can learn, contribute, and grow together through meaningful collaboration and hands-on project development.
+| **🌟 Community** | **💻 Technical** | **👥 Organization** |
+|:---------------:|:----------------:|:------------------:|
+| [[Discord Community](https://discord.com/invite/yjkTVQwTWs)](https://discord.com/invite/yjkTVQwTWs) | [[GitHub Organization](https://github.com/ZenYukti)](https://github.com/ZenYukti) | [[Team Structure](https://claude.ai/chat/5e8b9cd1-f8de-417d-8969-19ddad4e35de#-core-team-zencrew)](#-core-team-zencrew) |
+| [[LinkedIn Company](https://linkedin.com/company/zenyukti)](https://linkedin.com/company/zenyukti) | [[Website Repository](https://github.com/ZenYukti/website)](https://github.com/ZenYukti/website) | [[Getting Involved](https://claude.ai/chat/5e8b9cd1-f8de-417d-8969-19ddad4e35de#-getting-involved)](#-getting-involved) |
+| [[Official Website](https://zenyukti.github.io/website)](https://zenyukti.github.io/website) | [[Project Guidelines](https://claude.ai/chat/5e8b9cd1-f8de-417d-8969-19ddad4e35de#-technical-framework)](#-technical-framework) | [[Contact Us](https://claude.ai/chat/5e8b9cd1-f8de-417d-8969-19ddad4e35de#-contact--support)](#-contact--support) |
 
 ---
 
-## 🎯 Core Principles
+## 🌟 Our Identity
 
-| Principle | Description |
-|-----------|-------------|
-| **🎓 Learn** | Continuous learning through hands-on experience and community knowledge sharing |
-| **🔨 Build** | Creating real-world projects that solve problems and showcase skills |
-| **🤝 Share** | Open collaboration, knowledge transfer, and mutual upliftment |
+### Mission Statement
+> *To grow as a professional, inspiring developer community by building real-world projects, collaborating openly, and uplifting one another.*
 
----
+### Core Philosophy
 
-## 🏗️ Community Structure
+```
+🎓 LEARN    →  Continuous growth through hands-on experience
+🔨 BUILD    →  Real-world projects that solve actual problems  
+🤝 SHARE    →  Open collaboration and knowledge transfer
+```
 
-ZenYukti operates on a **three-tiered community model** designed for varied engagement levels:
-
-### 👥 Members (For the Masses)
-- **Purpose**: Stay connected with the tech ecosystem, get updates, and find inspiration
-- **Platforms**: WhatsApp (updates, chats), Discord (voice sessions, group discussions)
-- **Activities**: Receive opportunities, participate in discussions, network with peers
-
-### 🚀 Active Contributors (The Builders)
-- **Purpose**: Work on real-world projects, hackathons, and open-source initiatives
-- **Platforms**: ZenYukti GitHub Organization, Official Website (skill matching)
-- **Activities**: Project development, hackathon participation, cross-domain collaboration
-
-### 🧭 Mentors (Guides & Experts)
-- **Purpose**: Experienced seniors, alumni, and industry professionals offering guidance
-- **Activities**: Host live sessions (tech, careers, project building), provide reviews and mentorship
-- **Platform**: Discord live sessions, website-based mentorship programs
+### Why ZenYukti Exists
+- **🎯 Addressing Gaps**: Created for those who lack opportunities in traditional clubs (typically 30-35 selected from 1800+ applicants)
+- **🌍 Inclusive Vision**: Providing awareness, exposure, and hands-on execution for a broader audience
+- **⚡ Strategic Balance**: Playful motto attracts diverse talent while maintaining professional scalability
 
 ---
 
-## 🛠️ Technical Framework
+## 🏗️ Community Architecture
 
-### GitHub Organization Structure
-Our technical hub is powered by GitHub with comprehensive project management:
+ZenYukti operates on a **sophisticated three-tier engagement model**:
 
-- **🏢 Organization**: [[github.com/ZenYukti](https://github.com/ZenYukti)](https://github.com/ZenYukti)
-- **📋 Project Management**: GitHub Projects (Kanban boards)
-- **👥 Team Management**: GitHub Teams for access control
-- **💬 Communication**: GitHub Discussions for internal collaboration
-- **☁️ Development**: GitHub Codespaces (optional) for flexible coding
+### Tier 1: 👥 Members (Community Foundation)
+```
+PURPOSE     │ Stay connected with tech ecosystem, opportunities & inspiration
+PLATFORMS   │ WhatsApp (updates) • Discord (discussions & voice sessions)
+ACTIVITIES  │ Networking • Learning opportunities • Community events
+```
 
-### Planned Repositories
+### Tier 2: 🚀 Active Contributors (The Builders)
+```
+PURPOSE     │ Build real-world projects, hackathons & open-source initiatives
+PLATFORMS   │ GitHub Organization • Official Website (skill matching)
+ACTIVITIES  │ Project development • Hackathon participation • Cross-domain collaboration
+```
 
-| Repository | Purpose | Status |
-|------------|---------|--------|
-| **ZenYukti Official Website** | Community's central web presence | 🚧 In Development |
-| **Portfolio Templates** | Templates for SDEs, Designers, etc. | 📋 Planned |
-| **Hackathon Projects** | Dedicated space for hackathon work | 📋 Planned |
-| **Starter Kit** | CLI tool/templates for quick project setup | 📋 Planned |
-| **Community Challenges** | Weekly builds and collaborative challenges | 📋 Planned |
-
----
-
-## 🌈 Brand Identity
-
-### Color Palette
-
-| Color | Hex Code | Usage |
-|-------|----------|-------|
-| **Black** | `#000000` | Text, backgrounds |
-| **Purple** | `#8c52ff` | Primary accent |
-| **Pastel Lavender** | `#d07bea` | Primary brand color |
-| **Light Lavender** | `#e9c9f9` | Secondary highlights |
-| **White** | `#ffffff` | Backgrounds, text |
-
-### Messaging
-- **Tagline**: "Learn. Build. Share."
-- **Motto**: "We don't code. We play it."
-- **Signature**: "Built by students. Backed by passion."
+### Tier 3: 🧭 Mentors (Wisdom Keepers)
+```
+PURPOSE     │ Guide community growth through expertise & experience
+WHO         │ Seniors • Alumni • Industry professionals
+ACTIVITIES  │ Live tech sessions • Career guidance • Project reviews
+```
 
 ---
 
-## 👨‍💼 Core Team (ZenCrew)
+## 🛠️ Technical Infrastructure
 
-### Leadership
+### GitHub Organization Hub
+**Central Command**: [[github.com/ZenYukti](https://github.com/ZenYukti)](https://github.com/ZenYukti)
 
-| Role | Name | Responsibilities |
-|------|------|-----------------|
-| **Founder & Executive Head** | Ayush Hardeniya | Overall vision, GitHub org management, Asset administration |
+| **Feature** | **Implementation** | **Status** |
+|-------------|-------------------|------------|
+| **Project Management** | GitHub Projects (Kanban) | ✅ Active |
+| **Team Structure** | GitHub Teams & Roles | 🚧 Setting Up |
+| **Communication** | GitHub Discussions | ✅ Enabled |
+| **Development Environment** | GitHub Codespaces | 📋 Optional |
 
-### Department Leads
+### Repository Roadmap
 
-| Department | Lead | Co-Lead | Key Focus |
-|------------|------|---------|-----------|
-| **🎨 Design & Creativity** | Anvita Shukla | - | Social media designs, visual content |
-| **📢 PR & Outreach** | Avishi Sharma | - | External collaborations, pitching |
-| **⚙️ Operations** | - | Avinash Shukla, Ashutosh Mishra | Task coordination, Discord moderation |
-| **💻 Tech & Development** | - | Kaushal Sharma, Ayush Raj | Website development, technical support |
-| **📱 Social Media** | Ayush Shukla | - | Instagram, Twitter, LinkedIn management |
-
----
-
-## 🌐 Digital Presence
-
-### Official Platforms
-
-| Platform | URL | Purpose |
-|----------|-----|---------|
-| **GitHub Organization** | [[github.com/ZenYukti](https://github.com/ZenYukti)](https://github.com/ZenYukti) | Technical projects & collaboration |
-| **LinkedIn Company** | [[linkedin.com/company/zenyukti](https://linkedin.com/company/zenyukti)](https://linkedin.com/company/zenyukti) | Professional networking & brand presence |
-| **Discord Server** | [[Join Discord](https://discord.com/invite/yjkTVQwTWs)](https://discord.com/invite/yjkTVQwTWs) | Real-time communication & learning |
-| **Official Website** | [[zenyukti.in](https://zenyukti.github.io/website)](https://zenyukti.github.io/website) | Central information hub |
-| **Official Email** | zenyukti@ayushhardeniya.site | Professional communication |
-
-### Content Strategy
-- **LinkedIn**: 4-5 posts/week (insights, updates, member highlights)
-- **Instagram**: 1-2 posts/week (visual content, reels, behind-the-scenes)
-- **Twitter**: Daily/alternate day tweets (tech threads, updates)
-- **Future Blog**: Hashnode-powered publication for technical articles
+| **Repository** | **Purpose** | **Impact** | **Status** |
+|----------------|-------------|------------|------------|
+| **🌐 Official Website** | Community central hub & skill matching | High | 🚧 In Development |
+| **📁 Portfolio Templates** | Ready-to-use templates for developers | Medium | 📋 Planned |
+| **🏆 Hackathon Projects** | Competition and event submissions | High | 📋 Planned |
+| **⚡ Starter Kit** | CLI tools for rapid project setup | Medium | 📋 Planned |
+| **🎯 Community Challenges** | Weekly builds & collaborative projects | High | 📋 Planned |
 
 ---
 
-## 🚀 Getting Involved
+## 🎨 Brand Standards
 
-### For Members
-1. **Join our Discord**: [[discord.com/invite/yjkTVQwTWs](https://discord.com/invite/yjkTVQwTWs)](https://discord.com/invite/yjkTVQwTWs)
-2. **Follow us on LinkedIn**: Stay updated with opportunities
-3. **Participate in discussions**: Engage with the community
+### Visual Identity
 
-### For Contributors
-1. **Explore our GitHub**: Check out ongoing projects
-2. **Join project teams**: Use our website's skill-matching service
-3. **Contribute to open source**: Start with good first issues
+| **Element** | **Specification** | **Usage Context** |
+|-------------|------------------|-------------------|
+| **🖤 Black** | `#000000` | Typography, backgrounds |
+| **💜 Purple** | `#8c52ff` | Primary accent, CTAs |
+| **🌸 Pastel Lavender** | `#d07bea` | **Primary brand color** |
+| **✨ Light Lavender** | `#e9c9f9` | Secondary highlights |
+| **⚪ White** | `#ffffff` | Clean backgrounds, contrast |
 
-### For Mentors
-1. **Reach out via Discord**: Share your expertise
-2. **Host live sessions**: Tech talks, career guidance
-3. **Review projects**: Help guide community projects
-
----
-
-## 📈 Growth & Future Vision
-
-### Expansion Goals
-- **🌍 Global Reach**: Open and accessible to anyone, anywhere
-- **📝 Content Domain**: Hashnode-powered publication for dev blogs
-- **🤝 Strategic Partnerships**: Industry collaborations and sponsorships
-- **🏆 Impact Projects**: Real-world solutions with measurable impact
-
-### Success Metrics
-- Community growth across all platforms
-- Project contributions and completions
-- Member skill development and career advancement
-- Industry recognition and partnerships
+### Brand Voice
+- **Tagline**: *"Learn. Build. Share."*
+- **Motto**: *"We don't code. We play it."*
+- **Signature**: *"Built by students. Backed by passion."*
 
 ---
 
-## 📚 Wiki Navigation
+## 👑 Leadership & Organization
 
-### 📖 Essential Pages
-- **[[Getting Started Guide](https://claude.ai/chat/Getting-Started)](Getting-Started)** - New member onboarding
-- **[[Project Guidelines](https://claude.ai/chat/Project-Guidelines)](Project-Guidelines)** - How to contribute to projects
-- **[[Community Rules](https://claude.ai/chat/Community-Rules)](Community-Rules)** - Code of conduct and guidelines
-- **[[Team Structure](https://claude.ai/chat/Team-Structure)](Team-Structure)** - Detailed team information
+### 🎯 Executive Leadership
+| **Role** | **Leader** | **Core Responsibilities** |
+|----------|------------|---------------------------|
+| **Founder & Executive Head** | **Ayush Hardeniya** | Vision strategy • GitHub org management • Asset oversight |
 
-### 🛠️ Technical Documentation
-- **[[Development Setup](https://claude.ai/chat/Development-Setup)](Development-Setup)** - Local development environment
-- **[[Contributing Guide](https://claude.ai/chat/Contributing)](Contributing)** - How to contribute code
-- **[[API Documentation](https://claude.ai/chat/API-Docs)](API-Docs)** - Technical specifications
-- **[[Deployment Guide](https://claude.ai/chat/Deployment)](Deployment)** - Production deployment process
+### 🏢 Department Structure
+
+| **🎨 Design & Creativity** | **📢 PR & Outreach** | **⚙️ Operations** |
+|:------------------------:|:-------------------:|:----------------:|
+| **Lead**: Anvita Shukla | **Lead**: Avishi Sharma | **Co-Leads**: Avinash Shukla<br/>Ashutosh Mishra |
+| Social media design<br/>Visual content creation | External partnerships<br/>Community outreach | Task coordination<br/>Discord moderation |
+
+| **💻 Tech & Development** | **📱 Social Media** | **🎬 Content Creation** |
+|:------------------------:|:------------------:|:----------------------:|
+| **Co-Leads**: Kaushal Sharma<br/>Ayush Raj | **Lead**: Ayush Shukla | **Team**: Abbas, Chaitanya<br/>Shreshtha |
+| Website development<br/>Technical architecture | Platform management<br/>Community engagement | Video editing<br/>Graphics production |
+
+---
+
+## 🌐 Digital Ecosystem
+
+### Primary Platforms
+
+| **Platform** | **URL** | **Strategic Purpose** | **Content Strategy** |
+|--------------|---------|----------------------|---------------------|
+| **🐙 GitHub** | [[github.com/ZenYukti](https://github.com/ZenYukti)](https://github.com/ZenYukti) | Technical collaboration hub | Projects, code, documentation |
+| **💼 LinkedIn** | [[linkedin.com/company/zenyukti](https://linkedin.com/company/zenyukti)](https://linkedin.com/company/zenyukti) | Professional brand presence | 4-5 posts/week, member highlights |
+| **💬 Discord** | [[Join Server](https://discord.com/invite/yjkTVQwTWs)](https://discord.com/invite/yjkTVQwTWs) | Real-time community engagement | Live sessions, discussions |
+| **🌐 Website** | [[zenyukti.in](https://zenyukti.github.io/website)](https://zenyukti.github.io/website) | Central information hub | Projects, team, skill matching |
+| **📧 Email** | zenyukti@ayushhardeniya.site | Official communications | Professional correspondence |
+
+### Content & Publishing Strategy
+- **📝 Future Blog**: Hashnode-powered technical publication
+- **📱 Instagram**: Visual storytelling (1-2 posts/week)
+- **🐦 Twitter**: Tech insights & updates (daily/alternate)
+- **🎥 YouTube**: Tutorial content & community highlights (planned)
+
+---
+
+## 🚀 Participation Pathways
+
+### 🌱 For New Members
+1. **Join Discord Community** → [[discord.com/invite/yjkTVQwTWs](https://discord.com/invite/yjkTVQwTWs)](https://discord.com/invite/yjkTVQwTWs)
+2. **Follow Professional Updates** → [[LinkedIn Company Page](https://linkedin.com/company/zenyukti)](https://linkedin.com/company/zenyukti)
+3. **Engage in Discussions** → Participate in community conversations
+4. **Explore Opportunities** → Stay updated with learning and project opportunities
+
+### 🔨 For Active Contributors
+1. **Explore GitHub Projects** → [[github.com/ZenYukti](https://github.com/ZenYukti)](https://github.com/ZenYukti)
+2. **Join Development Teams** → Use website skill-matching service
+3. **Contribute to Open Source** → Start with "good first issue" labels
+4. **Lead Initiatives** → Propose and lead community projects
+
+### 🧭 For Mentors & Experts
+1. **Connect via Discord** → Share expertise with community
+2. **Host Knowledge Sessions** → Tech talks, career guidance, workshops
+3. **Review & Guide Projects** → Provide feedback on community initiatives
+4. **Industry Partnerships** → Facilitate collaborations and opportunities
+
+---
+
+## 📈 Growth Strategy & Vision
+
+### 🌍 Expansion Objectives
+- **Global Accessibility**: Open to contributors worldwide, not limited to any institution
+- **Professional Recognition**: Industry partnerships and sponsorship opportunities
+- **Impact Measurement**: Real-world project outcomes and member career advancement
+- **Knowledge Hub**: Comprehensive technical content and learning resources
+
+### 🎯 Success Metrics
+- **Community Growth**: Sustained increase across all platforms
+- **Project Delivery**: Completed projects with measurable impact
+- **Member Development**: Skill advancement and career progression tracking
+- **Industry Integration**: Professional opportunities and recognition
+
+### 🔮 Future Initiatives
+- **📚 Technical Publication**: Hashnode-powered developer blog
+- **🤝 Corporate Partnerships**: Industry collaboration programs  
+- **🏆 Impact Projects**: Solutions addressing real-world challenges
+- **🎓 Learning Pathways**: Structured skill development programs
+
+---
+
+## 📚 Documentation Hub
+
+### 🚀 Getting Started
+- **[[New Member Guide](https://claude.ai/chat/Getting-Started)](Getting-Started)** — Complete onboarding process
+- **[[Community Guidelines](https://claude.ai/chat/Community-Rules)](Community-Rules)** — Code of conduct and participation standards
+- **[[Skill Assessment](https://claude.ai/chat/Skill-Assessment)](Skill-Assessment)** — Find your contribution area
+
+### 🛠️ Technical Resources
+- **[[Development Setup](https://claude.ai/chat/Development-Setup)](Development-Setup)** — Local environment configuration
+- **[[Contributing Guide](https://claude.ai/chat/Contributing)](Contributing)** — Code contribution workflow
+- **[[API Documentation](https://claude.ai/chat/API-Docs)](API-Docs)** — Technical specifications and endpoints
+- **[[Deployment Process](https://claude.ai/chat/Deployment)](Deployment)** — Production deployment procedures
 
 ### 🎯 Project Resources
-- **[[Project Ideas](https://claude.ai/chat/Project-Ideas)](Project-Ideas)** - Community project suggestions
-- **[[Resource Library](https://claude.ai/chat/Resources)](Resources)** - Curated learning materials
-- **[[Template Gallery](https://claude.ai/chat/Templates)](Templates)** - Reusable project templates
-- **[[Best Practices](https://claude.ai/chat/Best-Practices)](Best-Practices)** - Code and project standards
+- **[[Project Ideas Repository](https://claude.ai/chat/Project-Ideas)](Project-Ideas)** — Community-driven project suggestions
+- **[[Resource Library](https://claude.ai/chat/Resources)](Resources)** — Curated learning materials and tools
+- **[[Template Gallery](https://claude.ai/chat/Templates)](Templates)** — Production-ready project templates
+- **[[Best Practices](https://claude.ai/chat/Best-Practices)](Best-Practices)** — Code standards and project guidelines
 
 ---
 
 ## 🤝 Contact & Support
 
-**Have questions? Need help? Want to contribute?**
+### 💬 Community Support
+- **General Questions**: [[Discord Community](https://discord.com/invite/yjkTVQwTWs)](https://discord.com/invite/yjkTVQwTWs)
+- **Technical Issues**: [[GitHub Issues](https://github.com/ZenYukti/website/issues)](https://github.com/ZenYukti/website/issues)
+- **Official Inquiries**: [[zenyukti@ayushhardeniya.site](mailto:zenyukti@ayushhardeniya.site)](mailto:zenyukti@ayushhardeniya.site)
 
-- **Discord**: [[Ask Questions](https://discord.com/invite/yjkTVQwTWs)](https://discord.com/invite/yjkTVQwTWs)
-- **Email**: [[Official Contact](mailto:zenyukti@ayushhardeniya.site)](mailto:zenyukti@ayushhardeniya.site)
-- **GitHub**: [[Report Issues](https://github.com/ZenYukti/website/issues)](https://github.com/ZenYukti/website/issues)
-
----
-
-**Built by students. Backed by passion.**
-
-*ZenYukti - Where learning meets building, and sharing creates community.*
-
-**⭐ Star our repositories • 🤝 Join our community • 🚀 Build the future together**
+### 🌟 Connect With Us
+- **Professional Updates**: [[LinkedIn Company](https://linkedin.com/company/zenyukti)](https://linkedin.com/company/zenyukti)
+- **Project Updates**: [[GitHub Organization](https://github.com/ZenYukti)](https://github.com/ZenYukti)
+- **Real-time Chat**: [[Discord Server](https://discord.com/invite/yjkTVQwTWs)](https://discord.com/invite/yjkTVQwTWs)
 
 ---
 
-*Last updated: July 30, 2025*
+## 🏆 Recognition & Achievements
+
+*As ZenYukti grows, this section will showcase our community achievements, project impacts, member success stories, and industry recognition.*
+
+---
+
+**🌟 Built by students. Backed by passion. Powered by community.**
+
+> *ZenYukti represents the intersection of learning, building, and sharing — where individual growth meets collective impact.*
+
+**Join the movement**: ⭐ Star our repositories • 🤝 Join our community • 🚀 Build the future together
+
+---
+
+*📅 Last updated: July 30, 2025 | 👥 Community-maintained documentation*
