@@ -208,7 +208,7 @@ Our **website-based matchmaking system** enables seamless collaboration across d
 ### For New Members
 
 #### 1. Join Our Platforms
-- 💬 **Discord:** [[Join our server](https://discord.com/invite/yjkTVQwTWs)](https://discord.com/invite/yjkTVQwTWs)
+- 💬 **Discord:** [Join our server](https://discord.gg/u9ARJuHK97)
 - 💼 **LinkedIn:** Follow [[ZenYukti Company Page](https://linkedin.com/company/zenyukti)](https://linkedin.com/company/zenyukti)
 - 🐙 **GitHub:** Star our [[organization](https://github.com/ZenYukti)](https://github.com/ZenYukti)
 
