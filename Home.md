@@ -318,12 +318,15 @@ npm run dev
 - **Professional Ambition:** Community-led with professional scalability
 - **Impact Focus:** Building solutions that create real-world value
 
+###Future Plans
+
 ✅ **Content/Publication Domain** - Hashnode integration for blogs and articles  
 ✅ **Authorship Program** - Dedicated content team + volunteers  
 ✅ **Website Integration** - Blog section with Hashnode backend  
 ✅ **Campus Ambassador** - Starting with Delhi NCR growth  
 ✅ **Event Conducting** - Future event hosting capabilities  
 ✅ **Campus Chapters** - Post-sponsorship expansion concept
+
 ---
 
 ## 🙏 Acknowledgments
