@@ -18,7 +18,7 @@
 | [[👥 Community Structure](https://github.com/ZenYukti/website/wiki#-community-structure)] | How we organize and collaborate |
 | [[🛠️ Technical Framework](https://github.com/ZenYukti/website/wiki#%EF%B8%8F-technical-framework)] | Our tech stack and project approach |
 | [[🌐 Digital Presence](https://github.com/ZenYukti/website/wiki#-digital-presence)] | Platforms and online presence |
-| [[👨‍💻 Team Structure](https://github.com/ZenYukti/website/wiki#-team-structure)] | Meet the ZenCrew |
+| [[👨‍💻 Team Structure](https://github.com/ZenYukti/website/wiki#-team-structure)] | Meet the ZenCrew | The Core Team |
 | [[🚀 Getting Started](https://github.com/ZenYukti/website/wiki#-getting-started)] | How to join and contribute |
 | [[📚 Resources](https://github.com/ZenYukti/website/wiki#-resources)] | Documentation and guides |
 
