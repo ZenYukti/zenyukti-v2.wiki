@@ -4,7 +4,7 @@
 ## 🌟 Join ZenYukti Community
 
 [![GitHub](https://img.shields.io/badge/GitHub-ZenYukti-black?style=for-the-badge&logo=github)](https://[github.com/ZenYukti](https://github.com/ZenYukti))
-[![Discord](https://img.shields.io/badge/Discord-Join-7289DA?style=for-the-badge&logo=discord)](https://discord.com/invite/yjkTVQwTWs)
+[![Discord](https://img.shields.io/badge/Discord-Join-7289DA?style=for-the-badge&logo=discord)](https://discord.gg/u9ARJuHK97)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/company/zenyukti)
 
 ### 📱 Quick Links
@@ -13,7 +13,7 @@
 |----------|---------|------|
 | 🐙 **GitHub** | Collaborate & contribute | [github.com/ZenYukti](https://github.com/ZenYukti) |
 | 💬 **Discord** | Community chat | [[Join Server](https://discord.com/invite/yjkTVQwTWs)](https://discord.com/invite/yjkTVQwTWs) |
-| 🌐 **Website** | Official hub | [[zenyukti.in](https://zenyukti.in/)](https://zenyukti.in) |
+| 🌐 **Website** | Official hub | [[zenyukti.in](https://zenyukti.github.io/assets)](https://zenyukti.github.io/website) |
 | 📧 **Email** | Contact us | zenyukti@ayushhardeniya.site |
 
 ---
