@@ -13,14 +13,14 @@
 
 | Section | Description |
 |---------|-------------|
-| [[🏠 Home](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-home)](#-home) | Overview and quick start |
-| [[🎯 About ZenYukti](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-about-zenyukti)](#-about-zenyukti) | Mission, vision, and core identity |
-| [[👥 Community Structure](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-community-structure)](#-community-structure) | How we organize and collaborate |
-| [[🛠️ Technical Framework](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#%EF%B8%8F-technical-framework)](#%EF%B8%8F-technical-framework) | Our tech stack and project approach |
-| [[🌐 Digital Presence](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-digital-presence)](#-digital-presence) | Platforms and online presence |
-| [[👨‍💻 Team Structure](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-team-structure)](#-team-structure) | Meet the ZenCrew |
-| [[🚀 Getting Started](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-getting-started)](#-getting-started) | How to join and contribute |
-| [[📚 Resources](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-resources)](#-resources) | Documentation and guides |
+| [[🏠 Home](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-home)] | Overview and quick start |
+| [[🎯 About ZenYukti](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-about-zenyukti)] | Mission, vision, and core identity |
+| [[👥 Community Structure](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-community-structure)] | How we organize and collaborate |
+| [[🛠️ Technical Framework](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#%EF%B8%8F-technical-framework)] | Our tech stack and project approach |
+| [[🌐 Digital Presence](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-digital-presence)] | Platforms and online presence |
+| [[👨‍💻 Team Structure](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-team-structure)] | Meet the ZenCrew |
+| [[🚀 Getting Started](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-getting-started)] | How to join and contribute |
+| [[📚 Resources](https://claude.ai/chat/05df6626-772d-42b8-87b1-f348e61f9e53#-resources)] | Documentation and guides |
 
 ---
 
@@ -39,7 +39,6 @@ ZenYukti is an **innovative community initiative** designed to empower individua
 
 | Metric | Value |
 |--------|-------|
-| **Founded** | June 28, 2025 |
 | **Mission** | Professional, inspiring developer community |
 | **Approach** | Community-led with professional scalability |
 | **Reach** | Beyond collegiate boundaries |
