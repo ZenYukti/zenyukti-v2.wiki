@@ -4,7 +4,7 @@
 <blockquote>
 <p align="center"><strong>"Learn. Build. Share."</strong> - Empowering developers through community-driven innovation</p>
 </blockquote>
-<p><a href="https://github.com/ZenYukti/website"><img src="https://img.shields.io/github/stars/ZenYukti/website?style=for-the-badge" alt="GitHub Stars"></a>
+<p align="center"><a href="https://github.com/ZenYukti/website"><img src="https://img.shields.io/github/stars/ZenYukti/website?style=for-the-badge" alt="GitHub Stars"></a>
 <a href="https://discord.com/invite/yjkTVQwTWs"><img src="https://img.shields.io/discord/your-discord-id?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord"></a>
 <a href="https://linkedin.com/company/zenyukti"><img src="https://img.shields.io/badge/LinkedIn-ZenYukti-blue?style=for-the-badge&amp;logo=linkedin" alt="LinkedIn"></a></p>
 <hr>
@@ -235,46 +235,23 @@ Our **website-based matchmaking system** enables seamless collaboration across d
 
 ## 👨‍💻 Team Structure
 
-### ZenCrew Leadership (Core Team)
+### Founder
 
-#### Executive Leadership
 | Role | Name | Responsibilities |
 |------|------|-----------------|
 | **Founder & Executive Head** | Ayush Hardeniya | Overall vision & execution, GitHub org management, Administrator of all assets |
 
-#### Department Leads
+### ZenCrew | The Core Team
 
-##### 🎨 Design & Creativity
-| Role | Name | Focus |
-|------|------|-------|
-| **Lead** | Anvita Shukla | Social media designs, reels |
-| **Video Editor** | Mohd. Abbas | Thumbnails, banners, video content |
-| **Production** | Chaitanya Sidwani | Content production |
-| **Graphics** | Shreshtha | Posts & banners |
-
-##### 📢 PR & Outreach
-| Role | Name | Focus |
-|------|------|-------|
-| **Lead** | Avishi Sharma | External collaborations, pitching ideas, outreach |
-
-##### ⚙️ Operations
-| Role | Name | Focus |
-|------|------|-------|
-| **Co-Lead** | Avinash Shukla | Task coordination, Discord moderation |
-| **Co-Lead** | Ashutosh Mishra | WhatsApp management, team engagement |
-
-##### 💻 Tech & Development
-| Role | Name | Focus |
-|------|------|-------|
-| **Co-Lead (Senior Dev)** | Kaushal Sharma | Website development |
-| **Co-Lead (Support)** | Ayush Raj | Design support & building |
-| **Backend Support** | Anand Vashishtha | Backend development |
-| **Frontend Dev** | Ayush Mani Tiwari | Frontend development |
-
-##### 📱 Social Media
-| Role | Name | Focus |
-|------|------|-------|
-| **Lead** | Ayush Shukla | Instagram, Twitter, LinkedIn management |
+| Department | Role | Name | Focus |
+|------------|------|------|-------|
+| **🎨 Design & Creativity** | Lead | Anvita Shukla | Social media designs, reels |
+| **📢 PR & Outreach** | Lead | Avishi Sharma | External collaborations, pitching ideas, outreach |
+| **⚙️ Operations** | Co-Lead | Avinash Shukla | Task coordination, Discord moderation |
+| **⚙️ Operations** | Co-Lead | Ashutosh Mishra | WhatsApp management, team engagement |
+| **💻 Tech & Development** | Co-Lead (Senior Dev) | Kaushal Sharma | Website development |
+| **💻 Tech & Development** | Co-Lead (Support) | Ayush Raj | Design support & building |
+| **📱 Social Media** | Lead | Ayush Shukla | Instagram, Twitter, LinkedIn management |
 
 ---
 
