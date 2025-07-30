@@ -1,14 +1,14 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Welcome to ZenYukti Wiki</h1>
+<!--StartFragment--><html><head></head><body><center><h1>Welcome to ZenYukti Wiki</h1>
 <p><strong>Learn. Build. Share.</strong></p>
-<p><a href="https://zenyukti.github.io/website"><img src="https://via.placeholder.com/200x80/8c52ff/ffffff?text=ZenYukti" alt="ZenYukti Logo"></a></p>
 <p><em>"We don't code. We play it."</em></p>
+</center>
 <hr>
-<p><a href="https://github.com/ZenYukti"><img src="https://img.shields.io/badge/GitHub-ZenYukti-black?style=for-the-badge&amp;logo=github" alt="GitHub Organization"></a>
-<a href="https://discord.com/invite/yjkTVQwTWs"><img src="https://img.shields.io/badge/Discord-Join%20Us-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord Community"></a>
-<a href="https://linkedin.com/company/zenyukti"><img src="https://img.shields.io/badge/LinkedIn-Follow-0077B5?style=for-the-badge&amp;logo=linkedin" alt="LinkedIn"></a>
-<a href="https://zenyukti.github.io/website"><img src="https://img.shields.io/badge/Website-zenyukti.in-purple?style=for-the-badge&amp;logo=web&amp;logoColor=white" alt="Website"></a></p>
+<p><strong>Quick Links:</strong></p>
+<ul>
+<li><a href="https://github.com/ZenYukti">GitHub Organization</a> | <a href="https://discord.com/invite/yjkTVQwTWs">Discord Community</a> | <a href="https://linkedin.com/company/zenyukti">LinkedIn</a> | <a href="https://zenyukti.github.io/website">Website</a></li>
+</ul>
 <hr>
 <h2>🌟 What is ZenYukti?</h2>
 <p>ZenYukti is an <strong>innovative community initiative</strong> designed to empower individuals through collaborative learning, building real-world projects, and sharing knowledge. We're not just another student club – we're a <strong>professional, inspiring developer community</strong> that extends far beyond collegiate boundaries.</p>
@@ -97,9 +97,11 @@ Principle | Description
 <hr>
 <h2>🤝 Contact &amp; Support</h2>
 <p><strong>Have questions? Need help? Want to contribute?</strong></p>
-<p><a href="https://discord.com/invite/yjkTVQwTWs"><img src="https://img.shields.io/badge/Discord-Ask%20Questions-5865F2?style=flat-square&amp;logo=discord" alt="Discord"></a>
-<a href="mailto:zenyukti@ayushhardeniya.site"><img src="https://img.shields.io/badge/Email-Official%20Contact-red?style=flat-square&amp;logo=gmail" alt="Email"></a>
-<a href="https://github.com/ZenYukti/website/issues"><img src="https://img.shields.io/badge/GitHub-Report%20Issues-black?style=flat-square&amp;logo=github" alt="GitHub Issues"></a></p>
+<ul>
+<li><strong>Discord</strong>: <a href="https://discord.com/invite/yjkTVQwTWs">Ask Questions</a></li>
+<li><strong>Email</strong>: <a href="mailto:zenyukti@ayushhardeniya.site">Official Contact</a></li>
+<li><strong>GitHub</strong>: <a href="https://github.com/ZenYukti/website/issues">Report Issues</a></li>
+</ul>
 <hr>
 <p><strong>Built by students. Backed by passion.</strong></p>
 <p><em>ZenYukti - Where learning meets building, and sharing creates community.</em></p>
@@ -111,16 +113,12 @@ Principle | Description
 
 **Learn. Build. Share.**
 
-[![ZenYukti Logo](https://via.placeholder.com/200x80/8c52ff/ffffff?text=ZenYukti)](https://zenyukti.github.io/website)
-
 *"We don't code. We play it."*
 
 ---
 
-[![GitHub Organization](https://img.shields.io/badge/GitHub-ZenYukti-black?style=for-the-badge&logo=github)](https://github.com/ZenYukti)
-[![Discord Community](https://img.shields.io/badge/Discord-Join%20Us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/yjkTVQwTWs)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/company/zenyukti)
-[![Website](https://img.shields.io/badge/Website-zenyukti.in-purple?style=for-the-badge&logo=web&logoColor=white)](https://zenyukti.github.io/website)
+**Quick Links:**
+- [[GitHub Organization](https://github.com/ZenYukti)](https://github.com/ZenYukti) | [[Discord Community](https://discord.com/invite/yjkTVQwTWs)](https://discord.com/invite/yjkTVQwTWs) | [[LinkedIn](https://linkedin.com/company/zenyukti)](https://linkedin.com/company/zenyukti) | [[Website](https://zenyukti.github.io/website)](https://zenyukti.github.io/website)
 
 ---
 
@@ -310,9 +308,9 @@ Our technical hub is powered by GitHub with comprehensive project management:
 
 **Have questions? Need help? Want to contribute?**
 
-[![Discord](https://img.shields.io/badge/Discord-Ask%20Questions-5865F2?style=flat-square&logo=discord)](https://discord.com/invite/yjkTVQwTWs)
-[![Email](https://img.shields.io/badge/Email-Official%20Contact-red?style=flat-square&logo=gmail)](mailto:zenyukti@ayushhardeniya.site)
-[![GitHub Issues](https://img.shields.io/badge/GitHub-Report%20Issues-black?style=flat-square&logo=github)](https://github.com/ZenYukti/website/issues)
+- **Discord**: [[Ask Questions](https://discord.com/invite/yjkTVQwTWs)](https://discord.com/invite/yjkTVQwTWs)
+- **Email**: [[Official Contact](mailto:zenyukti@ayushhardeniya.site)](mailto:zenyukti@ayushhardeniya.site)
+- **GitHub**: [[Report Issues](https://github.com/ZenYukti/website/issues)](https://github.com/ZenYukti/website/issues)
 
 ---
 
