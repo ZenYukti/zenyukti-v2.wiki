@@ -160,10 +160,10 @@ Our **website-based matchmaking system** enables seamless collaboration across d
 
 | Platform | URL | Purpose |
 |----------|-----|---------|
-| **GitHub** | [[github.com/ZenYukti](https://github.com/ZenYukti)](https://github.com/ZenYukti) | Technical hub & project collaboration |
-| **LinkedIn** | [[linkedin.com/company/zenyukti](https://linkedin.com/company/zenyukti)](https://linkedin.com/company/zenyukti) | Professional networking & brand presence |
-| **Discord** | [[https://discord.gg/u9ARJuHK97](https://discord.gg/u9ARJuHK97)](https://discord.gg/u9ARJuHK97) | Real-time communication & learning |
-| **Website** | [[https://zenyukti.github.io/website](https://zenyukti.github.io/website)](https://zenyukti.github.io/website) | Central information hub |
+| **GitHub** | (https://github.com/ZenYukti) | Technical hub & project collaboration |
+| **LinkedIn** | (https://linkedin.com/company/zenyukti) | Professional networking & brand presence |
+| **Discord** | (https://discord.gg/u9ARJuHK97) | Real-time communication & learning |
+| **Website** | https://zenyukti.github.io/website) | Central information hub |
 | **Email** | zenyukti@ayushhardeniya.site | Official communication |
 
 ### Content Strategy
@@ -193,12 +193,12 @@ Our **website-based matchmaking system** enables seamless collaboration across d
 
 | Department | Role | Name | Focus |
 |------------|------|------|-------|
-| **🎨 Design & Creativity** | Lead | Anvita Shukla | Social media designs, reels |
+| **🎨 Design & Creativity** | Lead | Anvita Shukla | Social media designs & graphics |
 | **📢 PR & Outreach** | Lead | Avishi Sharma | External collaborations, pitching ideas, outreach |
 | **⚙️ Operations** | Co-Lead | Avinash Shukla | Task coordination, Discord moderation |
 | **⚙️ Operations** | Co-Lead | Ashutosh Mishra | WhatsApp management, team engagement |
 | **💻 Tech & Development** | Co-Lead (Senior Dev) | Kaushal Sharma | Website development |
-| **💻 Tech & Development** | Co-Lead (Support) | Ayush Raj | Design support & building |
+| **💻 Tech & Development** | Co-Lead (Support) | Ayush Raj | Team support & building |
 | **📱 Social Media** | Lead | Ayush Shukla | Instagram, Twitter, LinkedIn management |
 
 ---
