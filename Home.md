@@ -318,22 +318,12 @@ npm run dev
 - **Professional Ambition:** Community-led with professional scalability
 - **Impact Focus:** Building solutions that create real-world value
 
-#### 📈 Upcoming Initiatives
-
-| Initiative | Description | Timeline |
-|------------|-------------|----------|
-| **Content Domain** | Hashnode-powered dev blogs | Q3 2025 |
-| **Global Expansion** | International community chapters | Q4 2025 |
-| **Mentorship Program** | Structured mentor-mentee matching | Q3 2025 |
-| **Certification Track** | Skill validation and certification | Q4 2025 |
-
-### Long-term Goals
-
-- 🎯 **10,000+ Community Members** by end of 2025
-- 🚀 **100+ Open Source Projects** in our organization
-- 🏆 **Industry Recognition** as leading developer community
-- 🌐 **Global Chapters** in major tech cities worldwide
-
+✅ **Content/Publication Domain** - Hashnode integration for blogs and articles  
+✅ **Authorship Program** - Dedicated content team + volunteers  
+✅ **Website Integration** - Blog section with Hashnode backend  
+✅ **Campus Ambassador** - Starting with Delhi NCR growth  
+✅ **Event Conducting** - Future event hosting capabilities  
+✅ **Campus Chapters** - Post-sponsorship expansion concept
 ---
 
 ## 🙏 Acknowledgments
