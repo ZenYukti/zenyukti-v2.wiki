@@ -5,7 +5,7 @@
 <p align="center"><strong>"Learn. Build. Share."</strong> - Empowering developers through community-driven innovation</p>
 </blockquote>
 <p align="center"><a href="https://github.com/ZenYukti/website"><img src="https://img.shields.io/github/stars/ZenYukti/website?style=for-the-badge" alt="GitHub Stars"></a>
-<a href="https://discord.com/invite/yjkTVQwTWs"><img src="https://img.shields.io/discord/your-discord-id?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord"></a>
+<a href="https://discord.gg/mN3DeFnb"><img src="https://img.shields.io/discord/your-discord-id?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord"></a>
 <a href="https://linkedin.com/company/zenyukti"><img src="https://img.shields.io/badge/LinkedIn-ZenYukti-blue?style=for-the-badge&amp;logo=linkedin" alt="LinkedIn"></a></p>
 <hr>
 <h2>📑 Navigation Guide</h2>
